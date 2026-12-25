@@ -3,65 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sınav Chat</title>
-<meta name="description" content="KPSS, YKS, DGS ve Ehliyet sınavlarına hazırlık uygulaması.">
+<title>Sınav Chat · KPSS, YKS, DGS ve Ehliyet'e birlikte hazırlan</title>
+<meta name="description" content="Sınav Chat: KPSS, YKS, DGS ve Ehliyet sınavlarına hazırlananlar için 3.000'den fazla soru, denemeler, istatistikler, yapay zekâ asistanı ve aynı sınava hazırlananlarla eşleşme. Google Play'de ücretsiz.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://sinavchat.github.io/">
+<meta name="theme-color" content="#0b0b1e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sınav Chat">
+<meta property="og:title" content="Sınav Chat · KPSS, YKS, DGS ve Ehliyet'e birlikte hazırlan">
+<meta property="og:description" content="Soru çöz, deneme çöz, gelişimini takip et ve aynı sınava hazırlananlarla eşleş. Google Play'de ücretsiz.">
+<meta property="og:url" content="https://sinavchat.github.io/">
+<meta property="og:image" content="https://sinavchat.github.io/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-play-app" content="app-id=com.kpsslab.app">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Sınav Chat","operatingSystem":"Android","applicationCategory":"EducationalApplication","inLanguage":"tr","url":"https://sinavchat.github.io/","installUrl":"https://play.google.com/store/apps/details?id=com.kpsslab.app","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"}}
+</script>
 <style>
-:root{--zemin:#0b0b1e;--kart:#14162a;--kenar:#2b2350;--mor:#8c3ddb;--acik:#c9b6ff;--yazi:#ececf6;--soluk:#a3a3bd}
+:root{--zemin:#0b0b1e;--kart:#14162a;--kenar:#2b2350;--mor:#8b5cf6;--pembe:#ec4899;--acik:#c9b6ff;--yazi:#ececf6;--soluk:#a3a3bd}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--zemin);color:var(--yazi);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;line-height:1.65;font-size:17px}
 a{color:var(--acik)}
 header{border-bottom:1px solid var(--kenar);background:#0f1024}
-.ust{max-width:860px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ust{max-width:1040px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .ust img{width:40px;height:40px;border-radius:10px}
 .ust .ad{font-weight:700;font-size:20px;color:#fff;text-decoration:none;margin-right:auto}
 .ust nav a{color:var(--soluk);text-decoration:none;margin-left:14px;font-size:15px}
 .ust nav a:hover{color:#fff}
-main{max-width:860px;margin:0 auto;padding:28px 16px 60px}
-h1{font-size:22px;margin:34px 0 10px;color:#fff}
-h1.baslik{font-size:30px;margin-top:8px}
-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;display:block;overflow-x:auto}
-th,td{border:1px solid var(--kenar);padding:10px;text-align:left;vertical-align:top}
-th{background:var(--kart)}
+main{max-width:1040px;margin:0 auto;padding:28px 16px 60px}
+h2{font-size:26px;margin:56px 0 6px;color:#fff;text-align:center}
+.alt{color:var(--soluk);text-align:center;margin:0 auto 22px;max-width:620px}
 .kart{background:var(--kart);border:1px solid var(--kenar);border-radius:18px;padding:20px;margin:16px 0}
-.hero{text-align:center;padding:30px 0 10px}
-.hero img{width:110px;height:110px;border-radius:26px}
-.hero h1{font-size:36px;margin:14px 0 6px}
-.hero p{color:var(--soluk);margin:0 auto;max-width:560px}
-.dugme{display:inline-block;background:var(--mor);color:#fff;text-decoration:none;padding:12px 22px;border-radius:14px;font-weight:600;margin:18px 6px 0}
-.ozellikler{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:30px 0 10px;
+  background:radial-gradient(600px 300px at 80% 0%,rgba(124,58,237,.28),transparent 70%)}
+.hero .logo{display:block;width:88px;height:88px;border-radius:22px}
+.rozet{display:inline-block;font-size:13px;font-weight:600;color:#bbf7d0;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);padding:4px 12px;border-radius:999px;margin:16px 0 4px}
+.hero h1{font-size:44px;line-height:1.15;margin:8px 0 14px;color:#fff}
+.hero h1 span{background:linear-gradient(90deg,var(--mor),var(--pembe));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--soluk);margin:0;max-width:520px}
+.dugme{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#111;text-decoration:none;padding:12px 22px;border-radius:14px;font-weight:700;margin:24px 0 0;box-shadow:0 8px 30px rgba(139,92,246,.25)}
+.dugme:hover{transform:translateY(-1px)}
+.dugme small{display:block;font-weight:500;font-size:12px;color:#555;line-height:1.1}
+.dugme b{display:block;font-size:19px;line-height:1.2}
+.not{font-size:13px;color:var(--soluk);margin-top:10px}
+.telefon{justify-self:center;width:min(300px,80vw);border-radius:34px;border:6px solid #1e1e34;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden}
+.telefon img{display:block;width:100%}
+.ozellikler{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
 .ozellikler .kart{margin:0}
-.ozellikler b{color:#fff}
+.ozellikler b{color:#fff;display:block;margin-bottom:4px}
+.sinavlar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.sinavlar span{background:var(--kart);border:1px solid var(--kenar);border-radius:999px;padding:8px 18px;font-weight:600;color:#fff}
+.galeri{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 16px}
+.galeri img{flex:0 0 auto;width:220px;border-radius:18px;scroll-snap-align:center;border:1px solid var(--kenar)}
+.sss details{background:var(--kart);border:1px solid var(--kenar);border-radius:14px;padding:14px 18px;margin:10px 0}
+.sss summary{cursor:pointer;font-weight:600;color:#fff}
+.sss p{margin:10px 0 0;color:var(--soluk)}
+.son{text-align:center}
 footer{border-top:1px solid var(--kenar);color:var(--soluk);font-size:14px;text-align:center;padding:20px 16px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero .logo{margin:0 auto}.hero p{margin:0 auto}.hero h1{font-size:34px}}
 </style>
 </head>
 <body>
 <header><div class="ust">
 <img src="icon.svg" alt=""><a class="ad" href="index.html">Sınav Chat</a>
-<nav><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="hesap-silme.html">Hesap silme</a></nav>
+<nav><a href="#ozellikler">Özellikler</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="hesap-silme.html">Hesap silme</a></nav>
 </div></header>
 <main>
 <section class="hero">
-<img src="icon.svg" alt="Sınav Chat simgesi">
-<h1>Sınav Chat</h1>
-<p>KPSS, YKS, DGS ve Ehliyet sınavlarına hazırlananlar için soru bankası, denemeler, çalışma istatistikleri, yapay zekâ asistanı ve aynı sınava hazırlananlarla tanışıp mesajlaşma.</p>
-<a class="dugme" href="#">Yakında Google Play'de</a>
-</section>
-<div class="ozellikler">
-<div class="kart"><b>Binlerce özgün soru</b><br>Ders ders konu testleri ve gerçek sınav formatında denemeler.</div>
-<div class="kart"><b>Yapay zekâ asistanı</b><br>Takıldığın sorunun çözümünü adım adım açıklar, sana çalışma planı hazırlar.</div>
-<div class="kart"><b>İstatistikler</b><br>Hangi derste ne kadar ilerlediğini, günlük serini ve çalışma süreni gör.</div>
-<div class="kart"><b>Çalışma arkadaşı bul</b><br>Aynı sınava hazırlananlarla eşleş, mesajlaş. 18 yaş ve üzeri içindir.</div>
+<div>
+<img class="logo" src="icon.svg" alt="Sınav Chat simgesi">
+<div class="rozet">● Google Play'de yayında</div>
+<h1>Tek başına değil, <span>birlikte</span> hazırlan.</h1>
+<p>KPSS, YKS, DGS ve Ehliyet sınavlarına hazırlananlar için soru bankası, denemeler, çalışma istatistikleri, yapay zekâ asistanı ve aynı sınava hazırlananlarla eşleşip mesajlaşma. Hepsi tek uygulamada, ücretsiz.</p>
+<a class="dugme" href="https://play.google.com/store/apps/details?id=com.kpsslab.app" rel="noopener">
+<svg width="28" height="30" viewBox="0 0 28 30" aria-hidden="true"><path d="M2 1.5 L17 15 L2 28.5 Z" fill="#8b5cf6"/><path d="M2 1.5 L22 12.5 L17 15 Z" fill="#ec4899"/><path d="M2 28.5 L22 17.5 L17 15 Z" fill="#6d28d9"/><path d="M22 12.5 L27 15 L22 17.5 L17 15 Z" fill="#f59e0b"/></svg>
+<span><small>Hemen indir</small><b>Google Play</b></span>
+</a>
+<div class="not">Android 10 ve üzeri · Eşleşme, mesajlaşma ve asistan 18 yaş ve üzeri içindir.</div>
 </div>
-<div class="kart">
+<div class="telefon"><img src="img/ana-sayfa.jpg" alt="Sınav Chat ana sayfa ekranı" width="540" height="885"></div>
+</section>
+
+<h2>Hangi sınava hazırlanıyorsun?</h2>
+<p class="alt">Sınavını seç, sana uygun dersler ve denemelerle başla.</p>
+<div class="sinavlar"><span>KPSS</span><span>YKS</span><span>DGS</span><span>Ehliyet</span></div>
+
+<h2 id="ozellikler">Neler var?</h2>
+<p class="alt">Çalışmanı kolaylaştıran her şey bir arada.</p>
+<div class="ozellikler">
+<div class="kart"><b>3.000'den fazla soru</b>Ders ders konu testleri, çıkmış sorular ve sınav tarzında denemeler.</div>
+<div class="kart"><b>Yapay zekâ asistanı</b>Takıldığın sorunun çözümünü adım adım açıklar, sana çalışma planı hazırlar.</div>
+<div class="kart"><b>İstatistikler</b>Hangi derste ne kadar ilerlediğini, günlük serini ve çalışma süreni gör.</div>
+<div class="kart"><b>Çalışma arkadaşı bul</b>Aynı sınava hazırlananlarla eşleş, mesajlaş, birlikte çalış.</div>
+<div class="kart"><b>Seviye ve seriler</b>Her gün çalış, serini koru, seviye atla.</div>
+<div class="kart"><b>Notlar ve favoriler</b>Beğendiğin soruları kaydet, notlarını tut, istediğin zaman tekrar et.</div>
+</div>
+
+<h2>Uygulamadan görüntüler</h2>
+<p class="alt">Kaydırarak göz at.</p>
+<div class="galeri">
+<img src="img/ekran-1.jpg" alt="Giriş ekranı" loading="lazy" width="540" height="960">
+<img src="img/ekran-2.jpg" alt="Ana sayfa" loading="lazy" width="540" height="960">
+<img src="img/ekran-3.jpg" alt="Denemeler" loading="lazy" width="540" height="960">
+<img src="img/ekran-4.jpg" alt="Soru ekranı" loading="lazy" width="540" height="960">
+<img src="img/ekran-5.jpg" alt="Yapay zekâ asistanı" loading="lazy" width="540" height="960">
+<img src="img/ekran-6.jpg" alt="İstatistikler" loading="lazy" width="540" height="960">
+<img src="img/ekran-7.jpg" alt="Profil" loading="lazy" width="540" height="960">
+</div>
+
+<h2>Sık sorulanlar</h2>
+<div class="sss">
+<details><summary>Uygulama ücretli mi?</summary><p>Hayır, Sınav Chat ücretsizdir. Uygulama reklamlarla desteklenir.</p></details>
+<details><summary>Sınav Chat resmî bir kurumun uygulaması mı?</summary><p>Hayır. Sınav Chat bağımsız bir uygulamadır; ÖSYM, MEB veya başka bir resmî kurumla bağlantısı yoktur. Sınav tarihleri ve başvurular için kurumların resmî sitelerini takip et.</p></details>
+<details><summary>Play Store'da uygulamayı bulamıyorum.</summary><p>Yukarıdaki Google Play düğmesine bas; uygulamanın sayfası doğrudan açılır. Uygulama Android 10 ve üzeri sürümlerde, 64 bit telefonlarda çalışır. "Cihazınız uyumlu değil" yazıyorsa telefonun bu şartları karşılamıyor olabilir.</p></details>
+<details><summary>Hesabımı ve verilerimi nasıl silerim?</summary><p>Uygulamada Ayarlar &gt; Hesabımı sil ile ya da <a href="hesap-silme.html">hesap silme sayfasındaki</a> adımlarla silebilirsin.</p></details>
+<details><summary>Bir sorun ya da hatalı soru buldum.</summary><p>Soru ekranındaki "Soruyu Bildir" ile bize iletebilir ya da <a href="mailto:sinavchat0@gmail.com">sinavchat0@gmail.com</a> adresine yazabilirsin.</p></details>
+</div>
+
+<div class="kart son">
 <b>Yasal bilgiler</b><br>
-<a href="gizlilik.html">Gizlilik Politikası ve KVKK Aydınlatma Metni</a><br>
-<a href="kosullar.html">Kullanım Koşulları</a><br>
+<a href="gizlilik.html">Gizlilik Politikası ve KVKK Aydınlatma Metni</a> ·
+<a href="kosullar.html">Kullanım Koşulları</a> ·
 <a href="hesap-silme.html">Hesap ve veri silme</a><br><br>
 İletişim ve destek: <a href="mailto:sinavchat0@gmail.com">sinavchat0@gmail.com</a>
 </div>
-
 </main>
 <footer>© 2026 Sınav Chat · <a href="mailto:sinavchat0@gmail.com">sinavchat0@gmail.com</a></footer>
 </body>
